@@ -23,9 +23,9 @@ LiveTalk is a room-based chat platform for **streamers**, **teachers** and **com
 
 | Sign in | Sign up |
 |:---:|:---:|
-| ![Sign in page](docs/screenshots/signin.png) | ![Sign up page](docs/screenshots/signup.png) |
+| ![Sign in page](Frontend/desktop-1-signin.png) | ![Sign up page](Frontend/desktop-2-signup.png) |
 | **Home** | **Chat room** |
-| ![Home page with create and join room forms](docs/screenshots/home.png) | ![Chat room with online users, messages and Super Chats](docs/screenshots/room.png) |
+| ![Home page with create and join room forms](Frontend/desktop-3-home.png) | ![Chat room with online users, messages and Super Chats](Frontend/desktop-4-room.png) |
 
 ## 🚀 Features
 
